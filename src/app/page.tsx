@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { SiteHeader } from "@/components/SiteHeader";
 import { exploreCards, stats } from "@/data/portfolio";
+import { withBasePath } from "@/lib/paths";
 
 export default function Home() {
   return (
@@ -11,7 +12,7 @@ export default function Home() {
           <div className="mx-auto w-full max-w-sm rounded-[1.7rem] bg-gradient-to-br from-cyan-300/35 via-slate-800/60 to-indigo-400/30 p-[1px] shadow-cyan">
             <div className="overflow-hidden rounded-[1.65rem] bg-gradient-to-b from-slate-800/90 to-slate-950 p-2">
               <img
-                src="/profile.jpg"
+                src={withBasePath("/profile.jpg")}
                 alt="Rajeshwar Muneeswaran"
                 className="h-[24rem] w-full rounded-[1.35rem] object-cover object-top saturate-105 contrast-105"
               />
@@ -31,7 +32,7 @@ export default function Home() {
                 financial product delivery at Fiserv.
             </p>
             <div className="flex flex-wrap gap-3">
-              <a href="/resume.pdf" className="rounded-full bg-cyan-300 px-5 py-3 font-medium text-slate-950 transition hover:bg-cyan-200">
+              <a href={withBasePath("/resume.pdf")} className="rounded-full bg-cyan-300 px-5 py-3 font-medium text-slate-950 transition hover:bg-cyan-200">
                 Download Resume
               </a>
               <Link

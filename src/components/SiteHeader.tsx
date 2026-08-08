@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { withBasePath } from "@/lib/paths";
 
 const links = [
   { label: "Home", href: "/" },
@@ -35,7 +36,7 @@ export function SiteHeader() {
           })}
         </div>
         <a
-          href="/resume.pdf"
+          href={withBasePath("/resume.pdf")}
           className="rounded-full border border-cyan-300/40 bg-cyan-400/10 px-4 py-2 text-sm font-medium text-cyan-100 transition hover:border-cyan-200/80 hover:bg-cyan-300/20"
         >
           Resume
